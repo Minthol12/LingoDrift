@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alien Grammar: Real Languages</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="stars"></div>
+    <div class="glow"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">⟡</div>
+      <div>
+        <div class="title" id="uiTitle">Language Logic</div>
+        <div class="subtitle" id="uiSubtitle">Solve meaning by patterns. No translation required.</div>
+      </div>
+    </div>
+
+    <div class="hud">
+      <div class="pill" id="levelPill">Level 1</div>
+
+      <div class="selectWrap">
+        <label class="miniLabel" id="uiLabelUILang">UI</label>
+        <select id="uiLangSelect" class="select"></select>
+      </div>
+
+      <div class="selectWrap">
+        <label class="miniLabel" id="uiLabelTargetLang">Target</label>
+        <select id="targetLangSelect" class="select"></select>
+      </div>
+
+      <button class="btn ghost" id="toggleHelpBtn" type="button">Help</button>
+      <button class="btn" id="restartBtn" type="button">Restart</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel glass">
+      <div class="panelHead">
+        <h2 id="uiExamplesHead">Examples</h2>
+        <div class="hintText" id="uiExamplesHint">Find repeated chunks and what changes.</div>
+      </div>
+      <div class="examples" id="examples"></div>
+    </section>
+
+    <section class="panel glass">
+      <div class="panelHead">
+        <h2 id="uiTestHead">Test</h2>
+        <div class="hintText" id="uiTestHint">Choose the sentence that matches the meaning.</div>
+      </div>
+
+      <div class="testBlock">
+        <div class="goalCard">
+          <div class="goalTop">
+            <div class="badge" id="uiGoalBadge">Make this meaning</div>
+            <div class="mini" id="goalMini"></div>
+          </div>
+          <div class="goalText big" id="goalMeaning"></div>
+        </div>
+
+        <div class="choices">
+          <div class="choicesHead">
+            <div class="badge" id="uiChoiceBadge">Pick a sentence</div>
+            <div class="mini" id="choiceMini"></div>
+          </div>
+          <div class="choiceGrid" id="choices"></div>
+        </div>
+      </div>
+
+      <div class="feedbackRow">
+        <div class="feedback" id="feedback">Pick a sentence to try.</div>
+        <button class="btn" id="nextBtn" type="button" disabled>Next</button>
+      </div>
+
+      <details class="help glass" id="helpBox">
+        <summary id="uiHowToSummary">How to play (no language knowledge needed)</summary>
+        <ul id="uiHowToList">
+          <li>Ignore “translation.” You’re solving a pattern.</li>
+          <li>Look for chunks that repeat across examples.</li>
+          <li>Placeholders A/B/X/Y stay the same. Only grammar changes.</li>
+          <li>Use logic: what changes when the meaning changes?</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="tiny" id="uiFooterTip">
+      Tip: If you can match patterns, you can win — even in a language you’ve never seen.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
